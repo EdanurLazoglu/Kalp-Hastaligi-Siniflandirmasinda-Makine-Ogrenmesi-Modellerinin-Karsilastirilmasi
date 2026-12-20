@@ -1,0 +1,6 @@
+veri,model,accuracy,precision,recall,f1,roc_auc,TN,FP,FN,TP
+HeartDisease,LogisticRegression,0.8696,0.8261,0.9048,0.8636,0.9562,21,4,2,19
+HeartDisease,KNN,0.8478,0.7917,0.9048,0.8444,0.9029,20,5,2,19
+HeartDisease,SVC,0.8696,0.8261,0.9048,0.8636,0.9562,21,4,2,19
+HeartDisease,RandomForest,0.8696,0.8261,0.9048,0.8636,0.9505,21,4,2,19
+HeartDisease,MLP,0.8913,0.8333,0.9524,0.8889,0.9562,21,4,1,20

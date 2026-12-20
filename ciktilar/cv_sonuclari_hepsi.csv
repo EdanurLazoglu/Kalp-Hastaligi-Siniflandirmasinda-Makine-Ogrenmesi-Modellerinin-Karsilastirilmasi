@@ -1,0 +1,11 @@
+veri,model,en_iyi_parametre,cv_f1_ort,cv_f1_std,cv_recall_ort,cv_recall_std,cv_roc_auc_ort,cv_roc_auc_std,cv_accuracy_ort,cv_accuracy_std,cv_precision_ort,cv_precision_std
+HeartDisease,LogisticRegression,{'model__C': 0.1},0.8177,0.0187,0.7967,0.0304,0.9061,0.0472,0.8366,0.0199,0.8416,0.0358
+HeartDisease,KNN,"{'model__n_neighbors': 5, 'model__weights': 'uniform'}",0.821,0.0259,0.8138,0.032,0.8792,0.044,0.8367,0.026,0.8298,0.0388
+HeartDisease,SVC,"{'model__C': 1, 'model__gamma': 0.01}",0.8067,0.0326,0.7627,0.0566,0.9005,0.0441,0.8327,0.0267,0.8601,0.0367
+HeartDisease,RandomForest,"{'model__max_depth': 8, 'model__min_samples_leaf': 3, 'model__n_estimators': 300}",0.8289,0.0539,0.8141,0.055,0.9121,0.0389,0.8445,0.0519,0.8472,0.0701
+HeartDisease,MLP,"{'model__alpha': 0.0001, 'model__hidden_layer_sizes': (16,), 'model__learning_rate_init': 0.01}",0.7606,0.0496,0.7801,0.1062,0.8495,0.0772,0.7744,0.0559,0.7619,0.1054
+StatlogHeart,LogisticRegression,{'model__C': 1},0.8346,0.0514,0.8143,0.0557,0.9081,0.0338,0.8561,0.0464,0.8569,0.0535
+StatlogHeart,KNN,"{'model__n_neighbors': 11, 'model__weights': 'uniform'}",0.7852,0.0616,0.7462,0.1022,0.9096,0.0366,0.8214,0.0457,0.839,0.0504
+StatlogHeart,SVC,"{'model__C': 1, 'model__gamma': 0.1}",0.8187,0.0746,0.7852,0.1051,0.9016,0.0432,0.8475,0.0611,0.861,0.0569
+StatlogHeart,RandomForest,"{'model__max_depth': None, 'model__min_samples_leaf': 1, 'model__n_estimators': 300}",0.8215,0.0412,0.7952,0.0809,0.9061,0.0371,0.8474,0.0329,0.8596,0.0594
+StatlogHeart,MLP,"{'model__alpha': 0.01, 'model__hidden_layer_sizes': (32, 16), 'model__learning_rate_init': 0.01}",0.769,0.0566,0.7457,0.0624,0.8735,0.0284,0.7987,0.0576,0.8015,0.0877

@@ -1,0 +1,6 @@
+model,kayip_veya_bolunme,calisma_mantigi,uygunluk
+LogisticRegression,Log-loss + L2,"Doğrusal sınır, olasılık üretir",Uygun (temel model)
+KNN,Kayıp fonksiyonu yok,"Öklid uzaklığı, k komşu oyu",Uygun (ölçekleme şart)
+SVC,Hinge kaybı,"RBF çekirdek, C ve gamma",Uygun
+RandomForest,Gini bölünme ölçütü,Bagging + özellik alt kümesi,Uygun
+MLP,Log-loss (ikili çapraz entropi),Gizli katmanlar + erken durdurma,Küçük veride uygun olmayabilir

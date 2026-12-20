@@ -1,0 +1,11 @@
+veri,model,accuracy,precision,recall,f1,roc_auc,TN,FP,FN,TP,maliyet,ortalama_maliyet
+HeartDisease,LogisticRegression,0.8696,0.8261,0.9048,0.8636,0.9562,21,4,2,19,,
+HeartDisease,KNN,0.8478,0.7917,0.9048,0.8444,0.9029,20,5,2,19,,
+HeartDisease,SVC,0.8696,0.8261,0.9048,0.8636,0.9562,21,4,2,19,,
+HeartDisease,RandomForest,0.8696,0.8261,0.9048,0.8636,0.9505,21,4,2,19,,
+HeartDisease,MLP,0.8913,0.8333,0.9524,0.8889,0.9562,21,4,1,20,,
+StatlogHeart,LogisticRegression,0.878,0.8421,0.8889,0.8649,0.9106,20,3,2,16,13.0,0.3171
+StatlogHeart,KNN,0.8049,0.75,0.8333,0.7895,0.901,18,5,3,15,20.0,0.4878
+StatlogHeart,SVC,0.878,0.8421,0.8889,0.8649,0.8937,20,3,2,16,13.0,0.3171
+StatlogHeart,RandomForest,0.8049,0.7778,0.7778,0.7778,0.8696,19,4,4,14,24.0,0.5854
+StatlogHeart,MLP,0.7805,0.7143,0.8333,0.7692,0.872,17,6,3,15,21.0,0.5122

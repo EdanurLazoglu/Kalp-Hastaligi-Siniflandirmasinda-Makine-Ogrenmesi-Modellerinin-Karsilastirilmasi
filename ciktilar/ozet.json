@@ -1,0 +1,9 @@
+{
+  "python": "3.13.1",
+  "sklearn": "1.10.0",
+  "pandas": "3.0.6",
+  "numpy": "2.5.4",
+  "seed": 42,
+  "cv": "StratifiedKFold(5, shuffle=True)",
+  "secim_olcutu": "f1"
+}
