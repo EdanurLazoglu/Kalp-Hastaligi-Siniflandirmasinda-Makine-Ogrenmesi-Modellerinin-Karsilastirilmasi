@@ -6,7 +6,7 @@
 [![Status](https://img.shields.io/badge/Phase-2%20Completed-success)]()
 
 **Konya Teknik Üniversitesi (KTÜN)** — *Uygulamalı Yapay Zeka* dersi dönem projesi  
-**Hazırlayan:** Edanur Lazoğlu (`241230002`)
+**Hazırlayan:** Edanur Lazoğlu 
 
 Bu çalışmada **UCI Heart Disease (Cleveland, ID 45)** ve **Statlog Heart (ID 145)** veri setleri üzerinde ikili kalp hastalığı sınıflandırması yapılmakta; veri sızıntısı önlenmiş `Pipeline` mimarisiyle **5 farklı makine öğrenmesi modeli** karşılaştırılmaktadır.
 
