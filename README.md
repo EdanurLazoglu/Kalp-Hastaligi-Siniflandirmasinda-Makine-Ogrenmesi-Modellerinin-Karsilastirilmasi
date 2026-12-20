@@ -48,26 +48,25 @@ Bu çalışmada **UCI Heart Disease (Cleveland, ID 45)** ve **Statlog Heart (ID 
     ├── arama_uzaylari.json
     └── ozet.json
   ```
-  ##🛠️ Kurulum
+## 🛠️ Kurulum
   - pip install numpy pandas matplotlib seaborn scikit-learn ucimlrepo
 
 
-##🚀 Çalıştırma
+## 🚀 Çalıştırma
 - Veriler ucimlrepo aracılığıyla UCI deposundan çekilir; bu nedenle ilk çalıştırmada internet bağlantısı gereklidir. Tüm adımlarda SEED = 42 sabittir.
 
 - Jupyter / VS Code Notebook: uyg_yz_faz_2.ipynb hücrelerini sırayla çalıştırın.
 
 - Değerlendirme sırasında test kümesine (%15) yalnızca predict (sınıf tahmini) ve predict_proba (ROC-AUC hesabı) uygulanır.
 
-
-##🧪 Yöntem Özeti
+## 🧪Yöntem Özeti
 1. **Veri Hazırlama:** İki veri seti yüklenir, kontrol_cakisma ile örtüşme oranı ciktilar/cakisma_ozet.csv dosyasına kaydedilir.
 
 2. **Model Seçimi:** Her model için dev kümesinde 5 katlı StratifiedKFold ile accuracy, precision, recall, f1 ve roc_auc metrikleri ölçülür; refit="f1" ile en iyi yapılandırma seçilir.
 
 3. **Test & Görselleştirme**: Karışıklık matrisleri, ROC eğrileri, metrik çubuk grafikleri, MLP eğitim/doğrulama eğrileri, RF özellik önemleri, LR katsayıları ve hatalı örnek tabloları üretilir.
 
-##📚 Veri Setleri
+## 📚 Veri Setleri
 - Heart Disease (Cleveland, ID 45): https://doi.org/10.24432/C52P4X
 
 - Statlog (Heart) (ID 145): https://doi.org/10.24432/C57303
