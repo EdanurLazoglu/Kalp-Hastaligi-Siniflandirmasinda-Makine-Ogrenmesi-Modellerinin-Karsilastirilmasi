@@ -49,15 +49,15 @@ Bu çalışmada **UCI Heart Disease (Cleveland, ID 45)** ve **Statlog Heart (ID 
     └── ozet.json
   ```
   ##🛠️ Kurulum
-pip install numpy pandas matplotlib seaborn scikit-learn ucimlrepo
+  - pip install numpy pandas matplotlib seaborn scikit-learn ucimlrepo
 
 
 ##🚀 Çalıştırma
-Veriler ucimlrepo aracılığıyla UCI deposundan çekilir; bu nedenle ilk çalıştırmada internet bağlantısı gereklidir. Tüm adımlarda SEED = 42 sabittir.
+- Veriler ucimlrepo aracılığıyla UCI deposundan çekilir; bu nedenle ilk çalıştırmada internet bağlantısı gereklidir. Tüm adımlarda SEED = 42 sabittir.
 
-Jupyter / VS Code Notebook: uyg_yz_faz_2.ipynb hücrelerini sırayla çalıştırın.
+- Jupyter / VS Code Notebook: uyg_yz_faz_2.ipynb hücrelerini sırayla çalıştırın.
 
-Değerlendirme sırasında test kümesine (%15) yalnızca predict (sınıf tahmini) ve predict_proba (ROC-AUC hesabı) uygulanır.
+- Değerlendirme sırasında test kümesine (%15) yalnızca predict (sınıf tahmini) ve predict_proba (ROC-AUC hesabı) uygulanır.
 
 
 ##🧪 Yöntem Özeti
